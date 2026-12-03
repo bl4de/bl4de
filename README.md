@@ -1,6 +1,6 @@
 **Software Engineer at @adobe :: Bug Bounty Hunter**
 
-![Jokes Card](https://readme-jokes.vercel.app/api)
+![Jokes Card](https://readme-jokes.vercel.app/api?theme=watermelon)
 
 <br/>
 <br/>
